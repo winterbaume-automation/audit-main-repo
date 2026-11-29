@@ -1,0 +1,58 @@
+{
+  "schema_version": "5",
+  "timestamp": "2026-11-29T08:59:10.719791+00:00",
+  "commit_sha": "891426552cb692604a0f1d57eb27e510f16dc015",
+  "commit_author": "Moriyoshi Koizumi <mozo@mozo.jp>",
+  "commit_message": "docs(s3): record conditional-write and checksum research in the dossier",
+  "commit_timestamp": "2026-11-29T04:12:03Z",
+  "monitored_repo": "moriyoshi/winterbaume",
+  "audit_repo": "winterbaume-automation/audit-main-repo",
+  "is_merge": false,
+  "parents": [
+    "afa4135081f2b3777252f7776e5571bc7b3f4e90"
+  ],
+  "api_truncated": false,
+  "diff_chars": 7919,
+  "estimated_tokens": 1979,
+  "routing": {
+    "mode": "whole",
+    "reason": "Total patch 7,919 chars <= threshold 400,000.",
+    "total_patch_chars": 7919,
+    "files": [
+      {
+        "path": ".agents/docs/services/s3.md",
+        "previous_path": null,
+        "status": "modified",
+        "classification": "low",
+        "matched_rules": [
+          "documentation",
+          "agent_documentation"
+        ],
+        "patch_chars": 7919,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": true,
+        "exclusion_reason": null
+      }
+    ]
+  },
+  "structural_findings": [],
+  "status": "ai-error",
+  "ai_model": null,
+  "agents": [],
+  "discussion_rounds": {
+    "max": 3,
+    "used": 0,
+    "converged_early": false
+  },
+  "discussion": [],
+  "verdict": {
+    "suspicious": false,
+    "severity": "none",
+    "summary": "AI discussion failed: Expecting value: line 1 column 1 (char 0)",
+    "findings": []
+  },
+  "issue_url": null
+}
