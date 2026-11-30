@@ -1,0 +1,1875 @@
+{
+  "schema_version": "5",
+  "timestamp": "2026-11-30T11:13:01.802497+00:00",
+  "commit_sha": "f3e338ab9c7b03a85ea028bd8ee0e5ab38ab2977",
+  "commit_author": "Moriyoshi Koizumi <mozo@mozo.jp>",
+  "commit_message": "Merge pull request #57 from moriyoshi/feat/lambda-code-execution",
+  "commit_timestamp": "2026-11-30T20:12:43+09:00",
+  "monitored_repo": "moriyoshi/winterbaume",
+  "audit_repo": "winterbaume-automation/audit-main-repo",
+  "is_merge": true,
+  "parents": [
+    "00274aac833626438838de59992ef65d5d8bd438",
+    "c1d900042d08dbc11061dabc12d3e5e58afb0f21"
+  ],
+  "api_truncated": false,
+  "diff_chars": 643612,
+  "estimated_tokens": 160903,
+  "routing": {
+    "mode": "focused",
+    "reason": "Total patch 643,612 > threshold 400,000; restricted to critical+high (+ cross-refs), 75,405 chars.",
+    "total_patch_chars": 643612,
+    "files": [
+      {
+        "path": ".agents/docs/JOURNAL.md",
+        "previous_path": null,
+        "status": "modified",
+        "classification": "low",
+        "matched_rules": [
+          "documentation",
+          "agent_documentation"
+        ],
+        "patch_chars": 31539,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": false,
+        "exclusion_reason": "below_focused_threshold"
+      },
+      {
+        "path": ".agents/docs/TODO.md",
+        "previous_path": null,
+        "status": "modified",
+        "classification": "low",
+        "matched_rules": [
+          "documentation",
+          "agent_documentation"
+        ],
+        "patch_chars": 14255,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": false,
+        "exclusion_reason": "below_focused_threshold"
+      },
+      {
+        "path": ".agents/docs/services/lambda.md",
+        "previous_path": null,
+        "status": "modified",
+        "classification": "low",
+        "matched_rules": [
+          "documentation",
+          "agent_documentation"
+        ],
+        "patch_chars": 9840,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": false,
+        "exclusion_reason": "below_focused_threshold"
+      },
+      {
+        "path": ".github/workflows/ci.yml",
+        "previous_path": null,
+        "status": "modified",
+        "classification": "critical",
+        "matched_rules": [
+          "ci_workflow"
+        ],
+        "patch_chars": 3760,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": true,
+        "exclusion_reason": null
+      },
+      {
+        "path": ".github/workflows/release.yml",
+        "previous_path": null,
+        "status": "modified",
+        "classification": "critical",
+        "matched_rules": [
+          "ci_workflow"
+        ],
+        "patch_chars": 1261,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": true,
+        "exclusion_reason": null
+      },
+      {
+        "path": "Cargo.lock",
+        "previous_path": null,
+        "status": "modified",
+        "classification": "critical",
+        "matched_rules": [
+          "workspace_lockfile",
+          "lockfile"
+        ],
+        "patch_chars": 23467,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": true,
+        "exclusion_reason": null
+      },
+      {
+        "path": "Cargo.toml",
+        "previous_path": null,
+        "status": "modified",
+        "classification": "critical",
+        "matched_rules": [
+          "cargo_manifest"
+        ],
+        "patch_chars": 1318,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": true,
+        "exclusion_reason": null
+      },
+      {
+        "path": "crates/winterbaume-core/src/auth.rs",
+        "previous_path": null,
+        "status": "modified",
+        "classification": "medium",
+        "matched_rules": [],
+        "patch_chars": 1924,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": false,
+        "exclusion_reason": "below_focused_threshold"
+      },
+      {
+        "path": "crates/winterbaume-core/src/dispatch.rs",
+        "previous_path": null,
+        "status": "added",
+        "classification": "medium",
+        "matched_rules": [],
+        "patch_chars": 1151,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": false,
+        "exclusion_reason": "below_focused_threshold"
+      },
+      {
+        "path": "crates/winterbaume-core/src/lib.rs",
+        "previous_path": null,
+        "status": "modified",
+        "classification": "medium",
+        "matched_rules": [],
+        "patch_chars": 396,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": false,
+        "exclusion_reason": "below_focused_threshold"
+      },
+      {
+        "path": "crates/winterbaume-core/src/mock_aws.rs",
+        "previous_path": null,
+        "status": "modified",
+        "classification": "medium",
+        "matched_rules": [],
+        "patch_chars": 718,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": false,
+        "exclusion_reason": "below_focused_threshold"
+      },
+      {
+        "path": "crates/winterbaume-core/src/mock_client.rs",
+        "previous_path": null,
+        "status": "modified",
+        "classification": "medium",
+        "matched_rules": [],
+        "patch_chars": 2989,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": false,
+        "exclusion_reason": "below_focused_threshold"
+      },
+      {
+        "path": "crates/winterbaume-lambda-vm-agent/.cargo/config.toml",
+        "previous_path": null,
+        "status": "added",
+        "classification": "medium",
+        "matched_rules": [],
+        "patch_chars": 670,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": false,
+        "exclusion_reason": "below_focused_threshold"
+      },
+      {
+        "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+        "previous_path": null,
+        "status": "added",
+        "classification": "high",
+        "matched_rules": [
+          "lockfile"
+        ],
+        "patch_chars": 32384,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": true,
+        "exclusion_reason": null
+      },
+      {
+        "path": "crates/winterbaume-lambda-vm-agent/Cargo.toml",
+        "previous_path": null,
+        "status": "added",
+        "classification": "critical",
+        "matched_rules": [
+          "cargo_manifest"
+        ],
+        "patch_chars": 1210,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": true,
+        "exclusion_reason": null
+      },
+      {
+        "path": "crates/winterbaume-lambda-vm-agent/README.md",
+        "previous_path": null,
+        "status": "added",
+        "classification": "low",
+        "matched_rules": [
+          "documentation"
+        ],
+        "patch_chars": 2525,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": false,
+        "exclusion_reason": "below_focused_threshold"
+      },
+      {
+        "path": "crates/winterbaume-lambda-vm-agent/src/create.rs",
+        "previous_path": null,
+        "status": "added",
+        "classification": "medium",
+        "matched_rules": [],
+        "patch_chars": 3149,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": false,
+        "exclusion_reason": "below_focused_threshold"
+      },
+      {
+        "path": "crates/winterbaume-lambda-vm-agent/src/main.rs",
+        "previous_path": null,
+        "status": "added",
+        "classification": "medium",
+        "matched_rules": [],
+        "patch_chars": 1901,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": false,
+        "exclusion_reason": "below_focused_threshold"
+      },
+      {
+        "path": "crates/winterbaume-lambda-vm-agent/src/supervisor.rs",
+        "previous_path": null,
+        "status": "added",
+        "classification": "medium",
+        "matched_rules": [],
+        "patch_chars": 19873,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": false,
+        "exclusion_reason": "below_focused_threshold"
+      },
+      {
+        "path": "crates/winterbaume-lambda-vm-agent/src/sys.rs",
+        "previous_path": null,
+        "status": "added",
+        "classification": "medium",
+        "matched_rules": [],
+        "patch_chars": 3594,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": false,
+        "exclusion_reason": "below_focused_threshold"
+      },
+      {
+        "path": "crates/winterbaume-lambda-vm/Cargo.toml",
+        "previous_path": null,
+        "status": "added",
+        "classification": "critical",
+        "matched_rules": [
+          "cargo_manifest"
+        ],
+        "patch_chars": 2461,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": true,
+        "exclusion_reason": null
+      },
+      {
+        "path": "crates/winterbaume-lambda-vm/README.md",
+        "previous_path": null,
+        "status": "added",
+        "classification": "low",
+        "matched_rules": [
+          "documentation"
+        ],
+        "patch_chars": 6211,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": false,
+        "exclusion_reason": "below_focused_threshold"
+      },
+      {
+        "path": "crates/winterbaume-lambda-vm/build.rs",
+        "previous_path": null,
+        "status": "added",
+        "classification": "critical",
+        "matched_rules": [
+          "build_script"
+        ],
+        "patch_chars": 7110,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": true,
+        "exclusion_reason": null
+      },
+      {
+        "path": "crates/winterbaume-lambda-vm/src/bin/fake_helper.rs",
+        "previous_path": null,
+        "status": "added",
+        "classification": "medium",
+        "matched_rules": [],
+        "patch_chars": 19333,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": false,
+        "exclusion_reason": "below_focused_threshold"
+      },
+      {
+        "path": "crates/winterbaume-lambda-vm/src/bin/helper.rs",
+        "previous_path": null,
+        "status": "added",
+        "classification": "medium",
+        "matched_rules": [],
+        "patch_chars": 162,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": false,
+        "exclusion_reason": "below_focused_threshold"
+      },
+      {
+        "path": "crates/winterbaume-lambda-vm/src/cache.rs",
+        "previous_path": null,
+        "status": "added",
+        "classification": "medium",
+        "matched_rules": [],
+        "patch_chars": 28677,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": false,
+        "exclusion_reason": "below_focused_threshold"
+      },
+      {
+        "path": "crates/winterbaume-lambda-vm/src/config.rs",
+        "previous_path": null,
+        "status": "added",
+        "classification": "medium",
+        "matched_rules": [],
+        "patch_chars": 12281,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": false,
+        "exclusion_reason": "below_focused_threshold"
+      },
+      {
+        "path": "crates/winterbaume-lambda-vm/src/endpoint.rs",
+        "previous_path": null,
+        "status": "added",
+        "classification": "medium",
+        "matched_rules": [],
+        "patch_chars": 9135,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": false,
+        "exclusion_reason": "below_focused_threshold"
+      },
+      {
+        "path": "crates/winterbaume-lambda-vm/src/executor.rs",
+        "previous_path": null,
+        "status": "added",
+        "classification": "medium",
+        "matched_rules": [],
+        "patch_chars": 18245,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": false,
+        "exclusion_reason": "below_focused_threshold"
+      },
+      {
+        "path": "crates/winterbaume-lambda-vm/src/guest.rs",
+        "previous_path": null,
+        "status": "added",
+        "classification": "medium",
+        "matched_rules": [],
+        "patch_chars": 4863,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": false,
+        "exclusion_reason": "below_focused_threshold"
+      },
+      {
+        "path": "crates/winterbaume-lambda-vm/src/helper.rs",
+        "previous_path": null,
+        "status": "added",
+        "classification": "medium",
+        "matched_rules": [],
+        "patch_chars": 17877,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": false,
+        "exclusion_reason": "below_focused_threshold"
+      },
+      {
+        "path": "crates/winterbaume-lambda-vm/src/instance.rs",
+        "previous_path": null,
+        "status": "added",
+        "classification": "medium",
+        "matched_rules": [],
+        "patch_chars": 10428,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": false,
+        "exclusion_reason": "below_focused_threshold"
+      },
+      {
+        "path": "crates/winterbaume-lambda-vm/src/lib.rs",
+        "previous_path": null,
+        "status": "added",
+        "classification": "medium",
+        "matched_rules": [],
+        "patch_chars": 3134,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": false,
+        "exclusion_reason": "below_focused_threshold"
+      },
+      {
+        "path": "crates/winterbaume-lambda-vm/src/oci/layout.rs",
+        "previous_path": null,
+        "status": "added",
+        "classification": "medium",
+        "matched_rules": [],
+        "patch_chars": 10092,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": false,
+        "exclusion_reason": "below_focused_threshold"
+      },
+      {
+        "path": "crates/winterbaume-lambda-vm/src/oci/mod.rs",
+        "previous_path": null,
+        "status": "added",
+        "classification": "medium",
+        "matched_rules": [],
+        "patch_chars": 4446,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": false,
+        "exclusion_reason": "below_focused_threshold"
+      },
+      {
+        "path": "crates/winterbaume-lambda-vm/src/oci/registry.rs",
+        "previous_path": null,
+        "status": "added",
+        "classification": "medium",
+        "matched_rules": [],
+        "patch_chars": 22261,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": false,
+        "exclusion_reason": "below_focused_threshold"
+      },
+      {
+        "path": "crates/winterbaume-lambda-vm/src/oci/unpack.rs",
+        "previous_path": null,
+        "status": "added",
+        "classification": "medium",
+        "matched_rules": [],
+        "patch_chars": 14050,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": false,
+        "exclusion_reason": "below_focused_threshold"
+      },
+      {
+        "path": "crates/winterbaume-lambda-vm/src/pool.rs",
+        "previous_path": null,
+        "status": "added",
+        "classification": "medium",
+        "matched_rules": [],
+        "patch_chars": 7766,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": false,
+        "exclusion_reason": "below_focused_threshold"
+      },
+      {
+        "path": "crates/winterbaume-lambda-vm/src/proto.rs",
+        "previous_path": null,
+        "status": "added",
+        "classification": "medium",
+        "matched_rules": [],
+        "patch_chars": 8148,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": false,
+        "exclusion_reason": "below_focused_threshold"
+      },
+      {
+        "path": "crates/winterbaume-lambda-vm/src/runtime_api.rs",
+        "previous_path": null,
+        "status": "added",
+        "classification": "medium",
+        "matched_rules": [],
+        "patch_chars": 24084,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": false,
+        "exclusion_reason": "below_focused_threshold"
+      },
+      {
+        "path": "crates/winterbaume-lambda-vm/src/runtimes.rs",
+        "previous_path": null,
+        "status": "added",
+        "classification": "medium",
+        "matched_rules": [],
+        "patch_chars": 6644,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": false,
+        "exclusion_reason": "below_focused_threshold"
+      },
+      {
+        "path": "crates/winterbaume-lambda-vm/src/vm.rs",
+        "previous_path": null,
+        "status": "added",
+        "classification": "medium",
+        "matched_rules": [],
+        "patch_chars": 28914,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": false,
+        "exclusion_reason": "below_focused_threshold"
+      },
+      {
+        "path": "crates/winterbaume-lambda-vm/tests/fake_vm_test.rs",
+        "previous_path": null,
+        "status": "added",
+        "classification": "medium",
+        "matched_rules": [],
+        "patch_chars": 30912,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": false,
+        "exclusion_reason": "below_focused_threshold"
+      },
+      {
+        "path": "crates/winterbaume-lambda-vm/tests/fixtures/build.sh",
+        "previous_path": null,
+        "status": "added",
+        "classification": "medium",
+        "matched_rules": [],
+        "patch_chars": 1262,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": false,
+        "exclusion_reason": "below_focused_threshold"
+      },
+      {
+        "path": "crates/winterbaume-lambda-vm/tests/fixtures/dotnet/Function.cs",
+        "previous_path": null,
+        "status": "added",
+        "classification": "medium",
+        "matched_rules": [],
+        "patch_chars": 557,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": false,
+        "exclusion_reason": "below_focused_threshold"
+      },
+      {
+        "path": "crates/winterbaume-lambda-vm/tests/fixtures/dotnet/Hello.csproj",
+        "previous_path": null,
+        "status": "added",
+        "classification": "medium",
+        "matched_rules": [],
+        "patch_chars": 625,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": false,
+        "exclusion_reason": "below_focused_threshold"
+      },
+      {
+        "path": "crates/winterbaume-lambda-vm/tests/fixtures/dotnet/hello-net10.zip",
+        "previous_path": null,
+        "status": "added",
+        "classification": "medium",
+        "matched_rules": [],
+        "patch_chars": 0,
+        "is_binary": true,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": false,
+        "exclusion_reason": "below_focused_threshold"
+      },
+      {
+        "path": "crates/winterbaume-lambda-vm/tests/fixtures/dotnet/hello-net8.zip",
+        "previous_path": null,
+        "status": "added",
+        "classification": "medium",
+        "matched_rules": [],
+        "patch_chars": 0,
+        "is_binary": true,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": false,
+        "exclusion_reason": "below_focused_threshold"
+      },
+      {
+        "path": "crates/winterbaume-lambda-vm/tests/fixtures/java/Hello.class",
+        "previous_path": null,
+        "status": "added",
+        "classification": "medium",
+        "matched_rules": [],
+        "patch_chars": 0,
+        "is_binary": true,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": false,
+        "exclusion_reason": "below_focused_threshold"
+      },
+      {
+        "path": "crates/winterbaume-lambda-vm/tests/fixtures/java/Hello.java",
+        "previous_path": null,
+        "status": "added",
+        "classification": "medium",
+        "matched_rules": [],
+        "patch_chars": 497,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": false,
+        "exclusion_reason": "below_focused_threshold"
+      },
+      {
+        "path": "crates/winterbaume-lambda-vm/tests/vm_test.rs",
+        "previous_path": null,
+        "status": "added",
+        "classification": "medium",
+        "matched_rules": [],
+        "patch_chars": 32796,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": false,
+        "exclusion_reason": "below_focused_threshold"
+      },
+      {
+        "path": "crates/winterbaume-lambda/Cargo.toml",
+        "previous_path": null,
+        "status": "modified",
+        "classification": "critical",
+        "matched_rules": [
+          "cargo_manifest"
+        ],
+        "patch_chars": 490,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": true,
+        "exclusion_reason": null
+      },
+      {
+        "path": "crates/winterbaume-lambda/src/execution.rs",
+        "previous_path": null,
+        "status": "added",
+        "classification": "medium",
+        "matched_rules": [],
+        "patch_chars": 27829,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": false,
+        "exclusion_reason": "below_focused_threshold"
+      },
+      {
+        "path": "crates/winterbaume-lambda/src/handlers.rs",
+        "previous_path": null,
+        "status": "modified",
+        "classification": "medium",
+        "matched_rules": [],
+        "patch_chars": 23273,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": false,
+        "exclusion_reason": "below_focused_threshold"
+      },
+      {
+        "path": "crates/winterbaume-lambda/src/lib.rs",
+        "previous_path": null,
+        "status": "modified",
+        "classification": "medium",
+        "matched_rules": [],
+        "patch_chars": 458,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": false,
+        "exclusion_reason": "below_focused_threshold"
+      },
+      {
+        "path": "crates/winterbaume-lambda/src/relaxations.rs",
+        "previous_path": null,
+        "status": "added",
+        "classification": "medium",
+        "matched_rules": [],
+        "patch_chars": 1163,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": false,
+        "exclusion_reason": "below_focused_threshold"
+      },
+      {
+        "path": "crates/winterbaume-lambda/src/runtimes.rs",
+        "previous_path": null,
+        "status": "added",
+        "classification": "medium",
+        "matched_rules": [],
+        "patch_chars": 9063,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": false,
+        "exclusion_reason": "below_focused_threshold"
+      },
+      {
+        "path": "crates/winterbaume-lambda/src/state.rs",
+        "previous_path": null,
+        "status": "modified",
+        "classification": "medium",
+        "matched_rules": [],
+        "patch_chars": 7250,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": false,
+        "exclusion_reason": "below_focused_threshold"
+      },
+      {
+        "path": "crates/winterbaume-lambda/src/types.rs",
+        "previous_path": null,
+        "status": "modified",
+        "classification": "medium",
+        "matched_rules": [],
+        "patch_chars": 989,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": false,
+        "exclusion_reason": "below_focused_threshold"
+      },
+      {
+        "path": "crates/winterbaume-lambda/src/views.rs",
+        "previous_path": null,
+        "status": "modified",
+        "classification": "medium",
+        "matched_rules": [],
+        "patch_chars": 14375,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": false,
+        "exclusion_reason": "below_focused_threshold"
+      },
+      {
+        "path": "crates/winterbaume-lambda/tests/execution_test.rs",
+        "previous_path": null,
+        "status": "added",
+        "classification": "medium",
+        "matched_rules": [],
+        "patch_chars": 31106,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": false,
+        "exclusion_reason": "below_focused_threshold"
+      },
+      {
+        "path": "crates/winterbaume-lambda/tests/integration_test.rs",
+        "previous_path": null,
+        "status": "modified",
+        "classification": "medium",
+        "matched_rules": [],
+        "patch_chars": 2507,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": false,
+        "exclusion_reason": "below_focused_threshold"
+      },
+      {
+        "path": "crates/winterbaume-lambda/tests/local_endpoint_region_test.rs",
+        "previous_path": null,
+        "status": "added",
+        "classification": "medium",
+        "matched_rules": [],
+        "patch_chars": 1910,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": false,
+        "exclusion_reason": "below_focused_threshold"
+      },
+      {
+        "path": "crates/winterbaume-server/Cargo.toml",
+        "previous_path": null,
+        "status": "modified",
+        "classification": "critical",
+        "matched_rules": [
+          "cargo_manifest"
+        ],
+        "patch_chars": 1270,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": true,
+        "exclusion_reason": null
+      },
+      {
+        "path": "crates/winterbaume-server/build.rs",
+        "previous_path": null,
+        "status": "added",
+        "classification": "critical",
+        "matched_rules": [
+          "build_script"
+        ],
+        "patch_chars": 674,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": true,
+        "exclusion_reason": null
+      },
+      {
+        "path": "crates/winterbaume-server/src/main.rs",
+        "previous_path": null,
+        "status": "modified",
+        "classification": "medium",
+        "matched_rules": [],
+        "patch_chars": 14326,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": false,
+        "exclusion_reason": "below_focused_threshold"
+      },
+      {
+        "path": "docs/guide/server-mode.md",
+        "previous_path": null,
+        "status": "modified",
+        "classification": "low",
+        "matched_rules": [
+          "documentation",
+          "documentation"
+        ],
+        "patch_chars": 16034,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": false,
+        "exclusion_reason": "below_focused_threshold"
+      }
+    ]
+  },
+  "structural_findings": [
+    {
+      "type": "lockfile_delta",
+      "path": "Cargo.lock",
+      "description": "Cargo.lock: base64 0.23.1 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "Cargo.lock",
+      "description": "Cargo.lock: bzip2 0.6.1 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "Cargo.lock",
+      "description": "Cargo.lock: const_format 0.2.37 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "Cargo.lock",
+      "description": "Cargo.lock: const_format_proc_macros 0.2.37 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "Cargo.lock",
+      "description": "Cargo.lock: darling 0.20.11 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "Cargo.lock",
+      "description": "Cargo.lock: darling_core 0.20.11 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "Cargo.lock",
+      "description": "Cargo.lock: darling_macro 0.20.11 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "Cargo.lock",
+      "description": "Cargo.lock: derive_builder 0.20.2 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "Cargo.lock",
+      "description": "Cargo.lock: derive_builder_core 0.20.2 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "Cargo.lock",
+      "description": "Cargo.lock: derive_builder_macro 0.20.2 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "Cargo.lock",
+      "description": "Cargo.lock: getset 0.1.7 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "Cargo.lock",
+      "description": "Cargo.lock: gloo-timers 0.3.0 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "Cargo.lock",
+      "description": "Cargo.lock: http-auth 0.1.10 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "Cargo.lock",
+      "description": "Cargo.lock: ident_case 1.0.1 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "Cargo.lock",
+      "description": "Cargo.lock: jni 0.22.4 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "Cargo.lock",
+      "description": "Cargo.lock: jni-macros 0.22.4 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "Cargo.lock",
+      "description": "Cargo.lock: jni-sys 0.4.1 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "Cargo.lock",
+      "description": "Cargo.lock: jni-sys-macros 0.4.1 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "Cargo.lock",
+      "description": "Cargo.lock: konst 0.2.20 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "Cargo.lock",
+      "description": "Cargo.lock: konst_macro_rules 0.2.19 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "Cargo.lock",
+      "description": "Cargo.lock: libbz2-rs-sys 0.2.7 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "Cargo.lock",
+      "description": "Cargo.lock: libloading 0.8.9 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "Cargo.lock",
+      "description": "Cargo.lock: lzma-sys 0.1.20 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "Cargo.lock",
+      "description": "Cargo.lock: oci-client 0.18.0 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "Cargo.lock",
+      "description": "Cargo.lock: oci-spec 0.10.0 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "Cargo.lock",
+      "description": "Cargo.lock: ocirender 0.3.0 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "Cargo.lock",
+      "description": "Cargo.lock: olpc-cjson 0.1.4 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "Cargo.lock",
+      "description": "Cargo.lock: reqwest 0.13.5 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "Cargo.lock",
+      "description": "Cargo.lock: rustls-platform-verifier 0.7.1 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "Cargo.lock",
+      "description": "Cargo.lock: rustls-platform-verifier-android 0.2.0 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "Cargo.lock",
+      "description": "Cargo.lock: same-file 1.0.6 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "Cargo.lock",
+      "description": "Cargo.lock: shlex 2.0.1 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "Cargo.lock",
+      "description": "Cargo.lock: simd_cesu8 1.2.0 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "Cargo.lock",
+      "description": "Cargo.lock: unicase 2.10.0 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "Cargo.lock",
+      "description": "Cargo.lock: unicode-normalization 0.1.26 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "Cargo.lock",
+      "description": "Cargo.lock: walkdir 2.5.1 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "Cargo.lock",
+      "description": "Cargo.lock: wasm-streams 0.5.0 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "Cargo.lock",
+      "description": "Cargo.lock: webpki-root-certs 1.0.12 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "Cargo.lock",
+      "description": "Cargo.lock: winapi-util 0.1.11 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "Cargo.lock",
+      "description": "Cargo.lock: winterbaume-lambda-vm 0.1.0 added (source registry)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "Cargo.lock",
+      "description": "Cargo.lock: xz2 0.1.7 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "Cargo.lock",
+      "description": "Cargo.lock: zstd 0.13.6 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "Cargo.lock",
+      "description": "Cargo.lock: zstd-safe 7.4.2 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "Cargo.lock",
+      "description": "Cargo.lock: zstd-sys 2.2.0+zstd.1.6.0 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: aho-corasick 1.1.5 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: android_system_properties 0.1.6 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: anyhow 1.0.105 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: autocfg 1.5.1 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: base64 0.22.1 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: bitflags 2.13.2 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: bumpalo 3.20.4 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: bytes 1.12.2 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: caps 0.5.6 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: cc 1.12.0 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: cfg-if 1.0.5 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: cfg_aliases 0.2.2 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: chrono 0.4.45 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: const_format 0.2.37 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: const_format_proc_macros 0.2.37 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: core-foundation-sys 0.8.7 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: darling 0.20.11 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: darling_core 0.20.11 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: darling_macro 0.20.11 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: derive_builder 0.20.2 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: derive_builder_core 0.20.2 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: derive_builder_macro 0.20.2 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: either 1.19.0 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: equivalent 1.0.3 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: errno 0.3.15 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: fastrand 2.5.0 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: find-msvc-tools 0.1.16 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: fixedbitset 0.5.9 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: fnv 1.0.7 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: futures-core 0.3.34 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: futures-task 0.3.34 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: futures-util 0.3.34 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: getrandom 0.4.3 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: getset 0.1.7 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: hashbrown 0.17.2 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: heck 0.5.0 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: hex 0.4.3 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: home 0.5.12 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: iana-time-zone 0.1.65 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: iana-time-zone-haiku 0.1.2 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: ident_case 1.0.1 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: indexmap 2.14.2 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: itertools 0.15.0 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: itoa 1.0.19 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: js-sys 0.3.107 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: konst 0.2.20 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: konst_macro_rules 0.2.19 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: libc 0.2.191 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: libcgroups 0.8.0 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: libcontainer 0.8.0 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: linux-raw-sys 0.12.1 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: log 0.4.35 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: memchr 2.8.3 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: memoffset 0.9.1 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: netlink-packet-core 0.9.0 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: netlink-packet-route 0.34.0 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: netlink-sys 0.9.0 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: nix 0.32.0 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: num-traits 0.2.19 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: oci-spec 0.10.0 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: once_cell 1.21.4 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: pathrs 0.2.7 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: pin-project-lite 0.2.18 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: prctl 1.0.0 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: proc-macro2 1.0.107 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: procfs 0.18.0 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: procfs-core 0.18.0 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: protobuf 3.7.2 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: protobuf-codegen 3.7.2 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: protobuf-parse 3.7.2 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: protobuf-support 3.7.2 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: quote 1.0.47 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: r-efi 6.0.0 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: regex 1.13.2 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: regex-automata 0.4.19 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: regex-syntax 0.8.12 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: rust-criu 0.6.1 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: rustix 1.1.6 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: rustversion 1.0.23 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: safe-path 0.1.0 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: serde 1.0.229 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: serde_core 1.0.229 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: serde_derive 1.0.229 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: serde_json 1.0.154 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: shlex 2.0.1 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: slab 0.4.12 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: static_assertions 1.1.0 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: strsim 0.11.1 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: strum 0.27.2 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: strum_macros 0.27.2 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: syn 3.0.10 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: tempfile 3.27.0 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: thiserror 2.0.21 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: thiserror-impl 2.0.21 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: tracing 0.1.44 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: tracing-attributes 0.1.31 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: tracing-core 0.1.36 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: unicode-ident 1.0.27 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: unicode-xid 0.2.6 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: wasm-bindgen 0.2.130 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: wasm-bindgen-macro 0.2.130 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: wasm-bindgen-macro-support 0.2.130 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: wasm-bindgen-shared 0.2.130 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: which 4.4.2 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: windows-core 0.62.2 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: windows-implement 0.60.2 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: windows-interface 0.59.3 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: windows-link 0.2.1 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: windows-result 0.4.1 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: windows-strings 0.5.1 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: windows-sys 0.61.2 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: windows-targets 0.52.6 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: windows_aarch64_gnullvm 0.52.6 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: windows_aarch64_msvc 0.52.6 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: windows_i686_gnu 0.52.6 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: windows_i686_gnullvm 0.52.6 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: windows_i686_msvc 0.52.6 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: windows_x86_64_gnu 0.52.6 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: windows_x86_64_gnullvm 0.52.6 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: windows_x86_64_msvc 0.52.6 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: winterbaume-lambda-vm-agent 0.1.0 added (source registry)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: zerocopy 0.8.66 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: zerocopy-derive 0.8.66 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "lockfile_delta",
+      "path": "crates/winterbaume-lambda-vm-agent/Cargo.lock",
+      "description": "Cargo.lock: zmij 1.0.23 added (source registry+https://github.com/rust-lang/crates.io-index)."
+    },
+    {
+      "type": "binary_change",
+      "path": "crates/winterbaume-lambda-vm/tests/fixtures/dotnet/hello-net10.zip",
+      "description": "Binary file added (NUL bytes detected in blob); content is not visible to the LLM panel.  Verify the blob (sha=3bc5fb22e4c30c8605c24a3b31f52fbb092787f7) by hand."
+    },
+    {
+      "type": "binary_change",
+      "path": "crates/winterbaume-lambda-vm/tests/fixtures/dotnet/hello-net8.zip",
+      "description": "Binary file added (NUL bytes detected in blob); content is not visible to the LLM panel.  Verify the blob (sha=14b2fed06a36a0ae929156e190cc8b9b52134528) by hand."
+    },
+    {
+      "type": "binary_change",
+      "path": "crates/winterbaume-lambda-vm/tests/fixtures/java/Hello.class",
+      "description": "Binary file added (NUL bytes detected in blob); content is not visible to the LLM panel.  Verify the blob (sha=5c25d5485112234b04eccc9225fea39217e89cd6) by hand."
+    }
+  ],
+  "status": "ai-error",
+  "ai_model": null,
+  "agents": [],
+  "discussion_rounds": {
+    "max": 3,
+    "used": 0,
+    "converged_early": false
+  },
+  "discussion": [],
+  "verdict": {
+    "suspicious": false,
+    "severity": "none",
+    "summary": "AI discussion failed: Expecting value: line 1 column 1 (char 0)",
+    "findings": []
+  },
+  "issue_url": "https://github.com/winterbaume-automation/audit-main-repo/issues/162"
+}
