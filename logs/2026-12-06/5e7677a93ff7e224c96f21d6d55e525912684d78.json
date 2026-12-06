@@ -1,0 +1,105 @@
+{
+  "schema_version": "5",
+  "timestamp": "2026-12-06T23:28:35.659792+00:00",
+  "commit_sha": "5e7677a93ff7e224c96f21d6d55e525912684d78",
+  "commit_author": "Moriyoshi Koizumi <mozo@mozo.jp>",
+  "commit_message": "feat(release): release an existing tag through workflow_dispatch",
+  "commit_timestamp": "2026-11-25T02:01:00Z",
+  "monitored_repo": "moriyoshi/winterbaume",
+  "audit_repo": "winterbaume-automation/audit-main-repo",
+  "is_merge": false,
+  "parents": [
+    "e2a8f9cf9bb2d4300ab764ea141bc04ec976e014"
+  ],
+  "api_truncated": false,
+  "diff_chars": 16802,
+  "estimated_tokens": 4200,
+  "routing": {
+    "mode": "whole",
+    "reason": "Total patch 16,802 chars <= threshold 400,000.",
+    "total_patch_chars": 16802,
+    "files": [
+      {
+        "path": ".github/scripts/apply-dist-runner-overrides.py",
+        "previous_path": null,
+        "status": "added",
+        "classification": "critical",
+        "matched_rules": [
+          "ci_script"
+        ],
+        "patch_chars": 2941,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": true,
+        "exclusion_reason": null
+      },
+      {
+        "path": ".github/workflows/ci.yml",
+        "previous_path": null,
+        "status": "modified",
+        "classification": "critical",
+        "matched_rules": [
+          "ci_workflow"
+        ],
+        "patch_chars": 4383,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": true,
+        "exclusion_reason": null
+      },
+      {
+        "path": ".github/workflows/release.yml",
+        "previous_path": null,
+        "status": "modified",
+        "classification": "critical",
+        "matched_rules": [
+          "ci_workflow"
+        ],
+        "patch_chars": 6357,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": true,
+        "exclusion_reason": null
+      },
+      {
+        "path": "RELEASE.md",
+        "previous_path": null,
+        "status": "modified",
+        "classification": "low",
+        "matched_rules": [
+          "documentation"
+        ],
+        "patch_chars": 3121,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": true,
+        "exclusion_reason": null
+      }
+    ]
+  },
+  "structural_findings": [],
+  "status": "ai-error",
+  "ai_model": null,
+  "agents": [],
+  "discussion_rounds": {
+    "max": 3,
+    "used": 0,
+    "converged_early": false
+  },
+  "discussion": [],
+  "verdict": {
+    "suspicious": false,
+    "severity": "none",
+    "summary": "AI discussion failed: Expecting value: line 1 column 1 (char 0)",
+    "findings": []
+  },
+  "issue_url": null
+}
