@@ -1,0 +1,55 @@
+{
+  "schema_version": "5",
+  "timestamp": "2026-12-07T23:03:32.449227+00:00",
+  "commit_sha": "cf7640d8ca4ad8a4eca25bf6b91fe2fe9e466021",
+  "commit_author": "Moriyoshi Koizumi <mozo@mozo.jp>",
+  "commit_message": "fix(release): build aarch64-apple-darwin on macos-15",
+  "commit_timestamp": "2026-11-25T01:53:16Z",
+  "monitored_repo": "moriyoshi/winterbaume",
+  "audit_repo": "winterbaume-automation/audit-main-repo",
+  "is_merge": false,
+  "parents": [
+    "94e9159d0fbe1e1eebb41e8408553a5cb5cb020b"
+  ],
+  "api_truncated": false,
+  "diff_chars": 588,
+  "estimated_tokens": 147,
+  "routing": {
+    "mode": "whole",
+    "reason": "Total patch 588 chars <= threshold 400,000.",
+    "total_patch_chars": 588,
+    "files": [
+      {
+        "path": "dist-workspace.toml",
+        "previous_path": null,
+        "status": "modified",
+        "classification": "medium",
+        "matched_rules": [],
+        "patch_chars": 588,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": true,
+        "exclusion_reason": null
+      }
+    ]
+  },
+  "structural_findings": [],
+  "status": "ai-error",
+  "ai_model": null,
+  "agents": [],
+  "discussion_rounds": {
+    "max": 3,
+    "used": 0,
+    "converged_early": false
+  },
+  "discussion": [],
+  "verdict": {
+    "suspicious": false,
+    "severity": "none",
+    "summary": "AI discussion failed: Expecting value: line 1 column 1 (char 0)",
+    "findings": []
+  },
+  "issue_url": null
+}
