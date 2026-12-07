@@ -1,0 +1,57 @@
+{
+  "schema_version": "5",
+  "timestamp": "2026-12-07T08:38:12.824901+00:00",
+  "commit_sha": "e2a8f9cf9bb2d4300ab764ea141bc04ec976e014",
+  "commit_author": "Moriyoshi Koizumi <mozo@mozo.jp>",
+  "commit_message": "fix(ci): run the CI gate on release tag pushes",
+  "commit_timestamp": "2026-11-25T01:54:57Z",
+  "monitored_repo": "moriyoshi/winterbaume",
+  "audit_repo": "winterbaume-automation/audit-main-repo",
+  "is_merge": false,
+  "parents": [
+    "cf7640d8ca4ad8a4eca25bf6b91fe2fe9e466021"
+  ],
+  "api_truncated": false,
+  "diff_chars": 1107,
+  "estimated_tokens": 276,
+  "routing": {
+    "mode": "whole",
+    "reason": "Total patch 1,107 chars <= threshold 400,000.",
+    "total_patch_chars": 1107,
+    "files": [
+      {
+        "path": ".github/workflows/ci.yml",
+        "previous_path": null,
+        "status": "modified",
+        "classification": "critical",
+        "matched_rules": [
+          "ci_workflow"
+        ],
+        "patch_chars": 1107,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": true,
+        "exclusion_reason": null
+      }
+    ]
+  },
+  "structural_findings": [],
+  "status": "ai-error",
+  "ai_model": null,
+  "agents": [],
+  "discussion_rounds": {
+    "max": 3,
+    "used": 0,
+    "converged_early": false
+  },
+  "discussion": [],
+  "verdict": {
+    "suspicious": false,
+    "severity": "none",
+    "summary": "AI discussion failed: Expecting value: line 1 column 1 (char 0)",
+    "findings": []
+  },
+  "issue_url": null
+}
