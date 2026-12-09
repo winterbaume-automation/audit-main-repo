@@ -1,0 +1,70 @@
+{
+  "schema_version": "5",
+  "timestamp": "2026-12-09T05:56:45.154470+00:00",
+  "commit_sha": "83aeb7c2f64e24bed9b1a14e57c77b5b8f0f7f5a",
+  "commit_author": "Moriyoshi Koizumi <mozo@mozo.jp>",
+  "commit_message": "Merge branch 'fix/open-issues-41-47' into feat/s3-bucket-policy-enforcement",
+  "commit_timestamp": "2026-11-21T03:11:00Z",
+  "monitored_repo": "moriyoshi/winterbaume",
+  "audit_repo": "winterbaume-automation/audit-main-repo",
+  "is_merge": true,
+  "parents": [
+    "931909558dc0097b85ef05f4baef816298da5b26",
+    "c214e1aa5a334ef04a5ad7ea2569ad22273ecab1"
+  ],
+  "api_truncated": false,
+  "diff_chars": 4408,
+  "estimated_tokens": 1102,
+  "routing": {
+    "mode": "whole",
+    "reason": "Total patch 4,408 chars <= threshold 400,000.",
+    "total_patch_chars": 4408,
+    "files": [
+      {
+        "path": "crates/winterbaume-dynamodb/src/types.rs",
+        "previous_path": null,
+        "status": "modified",
+        "classification": "medium",
+        "matched_rules": [],
+        "patch_chars": 1956,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": true,
+        "exclusion_reason": null
+      },
+      {
+        "path": "crates/winterbaume-ec2/src/handlers.rs",
+        "previous_path": null,
+        "status": "modified",
+        "classification": "medium",
+        "matched_rules": [],
+        "patch_chars": 2452,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": true,
+        "exclusion_reason": null
+      }
+    ]
+  },
+  "structural_findings": [],
+  "status": "ai-error",
+  "ai_model": null,
+  "agents": [],
+  "discussion_rounds": {
+    "max": 3,
+    "used": 0,
+    "converged_early": false
+  },
+  "discussion": [],
+  "verdict": {
+    "suspicious": false,
+    "severity": "none",
+    "summary": "AI discussion failed: Expecting value: line 1 column 1 (char 0)",
+    "findings": []
+  },
+  "issue_url": null
+}
