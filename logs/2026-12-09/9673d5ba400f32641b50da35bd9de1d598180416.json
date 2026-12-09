@@ -1,0 +1,55 @@
+{
+  "schema_version": "5",
+  "timestamp": "2026-12-09T21:24:43.771248+00:00",
+  "commit_sha": "9673d5ba400f32641b50da35bd9de1d598180416",
+  "commit_author": "Moriyoshi Koizumi <mozo@mozo.jp>",
+  "commit_message": "refactor(dynamodb): format the AWS-managed key id with bit arithmetic",
+  "commit_timestamp": "2026-11-21T03:10:56Z",
+  "monitored_repo": "moriyoshi/winterbaume",
+  "audit_repo": "winterbaume-automation/audit-main-repo",
+  "is_merge": false,
+  "parents": [
+    "553f730f0c7c3c97ecbb6f9c1b2f471438a16349"
+  ],
+  "api_truncated": false,
+  "diff_chars": 1956,
+  "estimated_tokens": 489,
+  "routing": {
+    "mode": "whole",
+    "reason": "Total patch 1,956 chars <= threshold 400,000.",
+    "total_patch_chars": 1956,
+    "files": [
+      {
+        "path": "crates/winterbaume-dynamodb/src/types.rs",
+        "previous_path": null,
+        "status": "modified",
+        "classification": "medium",
+        "matched_rules": [],
+        "patch_chars": 1956,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": true,
+        "exclusion_reason": null
+      }
+    ]
+  },
+  "structural_findings": [],
+  "status": "ai-error",
+  "ai_model": null,
+  "agents": [],
+  "discussion_rounds": {
+    "max": 3,
+    "used": 0,
+    "converged_early": false
+  },
+  "discussion": [],
+  "verdict": {
+    "suspicious": false,
+    "severity": "none",
+    "summary": "AI discussion failed: Expecting value: line 1 column 1 (char 0)",
+    "findings": []
+  },
+  "issue_url": null
+}
