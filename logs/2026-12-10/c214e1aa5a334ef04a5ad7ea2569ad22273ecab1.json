@@ -1,0 +1,55 @@
+{
+  "schema_version": "5",
+  "timestamp": "2026-12-10T09:49:28.246671+00:00",
+  "commit_sha": "c214e1aa5a334ef04a5ad7ea2569ad22273ecab1",
+  "commit_author": "Moriyoshi Koizumi <mozo@mozo.jp>",
+  "commit_message": "fix(ec2): simplify four id filters flagged by clippy::needless_bool",
+  "commit_timestamp": "2026-11-21T03:10:57Z",
+  "monitored_repo": "moriyoshi/winterbaume",
+  "audit_repo": "winterbaume-automation/audit-main-repo",
+  "is_merge": false,
+  "parents": [
+    "9673d5ba400f32641b50da35bd9de1d598180416"
+  ],
+  "api_truncated": false,
+  "diff_chars": 2452,
+  "estimated_tokens": 613,
+  "routing": {
+    "mode": "whole",
+    "reason": "Total patch 2,452 chars <= threshold 400,000.",
+    "total_patch_chars": 2452,
+    "files": [
+      {
+        "path": "crates/winterbaume-ec2/src/handlers.rs",
+        "previous_path": null,
+        "status": "modified",
+        "classification": "medium",
+        "matched_rules": [],
+        "patch_chars": 2452,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": true,
+        "exclusion_reason": null
+      }
+    ]
+  },
+  "structural_findings": [],
+  "status": "ai-error",
+  "ai_model": null,
+  "agents": [],
+  "discussion_rounds": {
+    "max": 3,
+    "used": 0,
+    "converged_early": false
+  },
+  "discussion": [],
+  "verdict": {
+    "suspicious": false,
+    "severity": "none",
+    "summary": "AI discussion failed: Expecting value: line 1 column 1 (char 0)",
+    "findings": []
+  },
+  "issue_url": null
+}
