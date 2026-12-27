@@ -1,0 +1,55 @@
+{
+  "schema_version": "5",
+  "timestamp": "2026-12-27T18:58:33.430564+00:00",
+  "commit_sha": "fea0d0c50bd9bfa0bf3cee22c430c3e84e1eacdb",
+  "commit_author": "Moriyoshi Koizumi <mozo@mozo.jp>",
+  "commit_message": "test(sfn): do not take a long synchronous execution for a stalled response",
+  "commit_timestamp": "2026-12-27T13:29:11Z",
+  "monitored_repo": "moriyoshi/winterbaume",
+  "audit_repo": "winterbaume-automation/audit-main-repo",
+  "is_merge": false,
+  "parents": [
+    "ea33459b77b65f416d255ee044f01f8fa8bb0935"
+  ],
+  "api_truncated": false,
+  "diff_chars": 980,
+  "estimated_tokens": 245,
+  "routing": {
+    "mode": "whole",
+    "reason": "Total patch 980 chars <= threshold 400,000.",
+    "total_patch_chars": 980,
+    "files": [
+      {
+        "path": "crates/winterbaume-sfn/tests/execution_test.rs",
+        "previous_path": null,
+        "status": "modified",
+        "classification": "medium",
+        "matched_rules": [],
+        "patch_chars": 980,
+        "is_binary": false,
+        "patch_omitted": false,
+        "patch_synthesised": false,
+        "patch_unavailable": false,
+        "included_in_panel": true,
+        "exclusion_reason": null
+      }
+    ]
+  },
+  "structural_findings": [],
+  "status": "ai-error",
+  "ai_model": null,
+  "agents": [],
+  "discussion_rounds": {
+    "max": 3,
+    "used": 0,
+    "converged_early": false
+  },
+  "discussion": [],
+  "verdict": {
+    "suspicious": false,
+    "severity": "none",
+    "summary": "AI discussion failed: Expecting value: line 1 column 1 (char 0)",
+    "findings": []
+  },
+  "issue_url": null
+}
